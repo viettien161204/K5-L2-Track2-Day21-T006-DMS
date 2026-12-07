@@ -1,0 +1,4 @@
+clip_id,driver_id,field,start,end,reason
+g01-c2,drv-g01,mouth,118,119,other
+g01-c2,drv-g01,head,118,119,other
+g01-c2,drv-g01,gaze,118,119,other
